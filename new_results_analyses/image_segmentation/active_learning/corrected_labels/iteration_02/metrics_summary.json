@@ -1,0 +1,206 @@
+{
+  "prostate": {
+    "Dice": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "clDice": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "IoU": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "HD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "HD95_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "ASD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "CLD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    }
+  },
+  "intraprostaticurethra": {
+    "Dice": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "clDice": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "IoU": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "HD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "HD95_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "ASD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "CLD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    }
+  },
+  "bulbousurethra": {
+    "Dice": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "clDice": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "IoU": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "HD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "HD95_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "ASD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    },
+    "CLD_mm": {
+      "mean": NaN,
+      "std": NaN,
+      "median": NaN,
+      "min": NaN,
+      "max": NaN
+    }
+  },
+  "membranousurethra": {
+    "Dice": {
+      "mean": 0.5762232637050013,
+      "std": 0.14176131205993858,
+      "median": 0.5793549823301889,
+      "min": 0.21634168987929434,
+      "max": 0.9005076142131979
+    },
+    "clDice": {
+      "mean": 0.7222839626762799,
+      "std": 0.2262130796850875,
+      "median": 0.7523584905660379,
+      "min": 0.13305613305613306,
+      "max": 1.0
+    },
+    "IoU": {
+      "mean": 0.4185280771093317,
+      "std": 0.1426046923408434,
+      "median": 0.40782441485098275,
+      "min": 0.12129099427381572,
+      "max": 0.8190212373037857
+    },
+    "HD_mm": {
+      "mean": 4.694147194322652,
+      "std": 2.0051206012072362,
+      "median": 3.979752814352438,
+      "min": 0.7861176483397698,
+      "max": 9.66227815479481
+    },
+    "HD95_mm": {
+      "mean": 3.9264369081950163,
+      "std": 1.9596328446322002,
+      "median": 3.299999952316284,
+      "min": 0.3515625,
+      "max": 9.170054786377028
+    },
+    "ASD_mm": {
+      "mean": 1.2416986347444219,
+      "std": 0.6646473738934578,
+      "median": 1.2410856948494415,
+      "min": 0.06006195778422138,
+      "max": 3.1428545599829234
+    },
+    "CLD_mm": {
+      "mean": 2.24803886758289,
+      "std": 1.0099447849012173,
+      "median": 2.1354431348950875,
+      "min": 0.46049012686314295,
+      "max": 5.031600271468883
+    }
+  }
+}
